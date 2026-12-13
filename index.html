@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tim McDonald Woodworks | Custom Woodwork and Hand-Carved Originals</title>
+<meta name="description" content="Tim McDonald Woodworks: crown molding, ceilings, doors, vanities and built-ins, plus hand-carved Phone Thrones, chip-carved panels, canes and one-of-a-kind carvings.">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tim McDonald Woodworks">
+<meta property="og:description" content="Custom woodwork for your home and hand-carved originals you won't find anywhere else.">
+<!-- EDIT once the domain is live: put the full address in front, like https://www.yourdomain.com/img/chip-mandala.jpg -->
+<meta property="og:image" content="img/chip-mandala.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b0b0c'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23c4c8cb' font-family='serif' font-weight='bold'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0c;--bg2:#141416;--card:#1b1b1e;--ink:#ecedee;--mute:#a5acaf;--silver:#c4c8cb;--line:#2c2d31}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:var(--silver)}
+.bl{font-family:"Pirata One","UnifrakturCook",serif;font-weight:400;letter-spacing:.01em}
+.metal{background:linear-gradient(180deg,#ffffff 0%,#c9cdd0 45%,#8d9396 55%,#e6e8ea 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h2{font-size:clamp(36px,5vw,54px);line-height:1.05;margin:0 0 12px;text-wrap:balance}
+.lede{color:var(--mute);max-width:62ch;margin:0 0 32px}
+nav{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav .logo{font-size:28px;text-decoration:none;margin-right:auto}
+nav .links{display:flex;gap:4px 18px;flex-wrap:wrap}
+nav .links a{font:600 15px Barlow Condensed,sans-serif;text-decoration:none;color:var(--mute);padding:8px 0}
+nav .links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:4px;font:700 17px "Barlow Condensed",sans-serif;text-decoration:none;cursor:pointer;border:1px solid var(--silver);background:linear-gradient(180deg,#e9ebec,#a9afb2);color:#0b0b0c}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.hero{text-align:center;padding:clamp(40px,7vw,96px) max(5vw,16px) 0;background:radial-gradient(ellipse at 50% 0%,#26272b 0%,var(--bg) 65%)}
+.hero h1{font-size:clamp(58px,11vw,136px);line-height:.95;margin:0}
+.hero .sub{font:600 clamp(18px,2.4vw,24px) "Barlow Condensed",sans-serif;color:var(--silver);margin:14px 0 6px}
+.hero p{color:var(--mute);max-width:56ch;margin:0 auto 26px}
+.hero .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:clamp(32px,5vw,56px)}
+.wall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;max-width:1240px;margin:0 auto;align-items:end}
+.wall img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px 4px 0 0;filter:saturate(1.05);box-shadow:0 -10px 40px rgba(0,0,0,.6)}
+.wall img:nth-child(odd){aspect-ratio:3/3.6}
+.rule{height:6px;background:linear-gradient(90deg,#55595c,#e6e8ea,#55595c)}
+.thrones{background:var(--bg2);position:relative;overflow:hidden;isolation:isolate}
+.bgvid{position:absolute;inset:-12px;width:calc(100% + 24px);height:calc(100% + 24px);object-fit:cover;filter:blur(4px) brightness(.32) saturate(1.1);z-index:-1;pointer-events:none}
+.thrones::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,12,.15),rgba(11,11,12,.75));z-index:-1}
+.tgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.tpics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tpics button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:6px;overflow:hidden}
+.tpics img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .4s}
+.tpics button:hover img{transform:scale(1.04)}
+.tpics button:first-child{grid-row:span 2}
+.tpics button:first-child img{aspect-ratio:auto;height:100%}
+.points{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:10px}
+.points li{padding-left:28px;position:relative}
+.points li::before{content:"✠";position:absolute;left:0;color:var(--silver)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mute);font:600 16px "Barlow Condensed",sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--silver);color:#0b0b0c;border-color:var(--silver)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.item{margin:0;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;cursor:zoom-in;width:100%;padding:0;text-align:left;color:inherit;font:inherit;display:block}
+.item img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.item span{display:block;padding:10px 12px;font:600 16px "Barlow Condensed",sans-serif;color:var(--silver)}
+.custom{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:0 0 36px}
+.svc div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px}
+.svc b{display:block;font:700 20px "Barlow Condensed",sans-serif;color:#fff;margin-bottom:4px}
+.svc p{margin:0;color:var(--mute);font-size:16px}
+.jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.jobs figure:first-child{grid-column:span 2;grid-row:span 2}
+.jobs figure:first-child{display:flex;flex-direction:column}
+.jobs figure:last-child{grid-column:1/-1}
+.jobs figure:last-child img{aspect-ratio:2/1}
+.jobs figure:first-child img{aspect-ratio:auto;flex:1 1 0;min-height:320px;height:0}
+.jobs figure{margin:0;background:var(--card);border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.jobs img{width:100%;aspect-ratio:3/4;object-fit:cover;cursor:zoom-in}
+.jobs figcaption{padding:10px 12px;font-size:15px;color:var(--mute)}
+.jobs figcaption b{color:#fff;font:700 17px "Barlow Condensed",sans-serif;display:block}
+.soon{margin-top:16px;color:var(--mute);font-size:15px}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px);align-items:center}
+.about img{border-radius:6px;width:100%;aspect-ratio:4/5;object-fit:cover}
+.contact{background:var(--bg2);border-top:1px solid var(--line)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font:600 15px "Barlow Condensed",sans-serif;color:var(--silver)}
+input,textarea,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:12px;min-height:46px;width:100%}
+textarea{min-height:130px;resize:vertical}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.out{display:none;background:var(--card);border:1px solid var(--silver);border-radius:6px;padding:16px}
+.out.show{display:block}
+.out pre{white-space:pre-wrap;font:15px/1.5 Barlow,sans-serif;margin:0 0 12px;color:var(--ink)}
+.info p{margin:0 0 14px}
+.note{font-size:13px;color:#7d8387}
+footer{text-align:center;padding:36px 16px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+footer .bl{font-size:34px;display:block;margin-bottom:6px}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,900px);max-height:92vh}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog img{max-height:80vh;width:auto;margin:0 auto;border-radius:6px}
+dialog .cap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 0;color:#fff;font:600 18px "Barlow Condensed",sans-serif}
+dialog .close{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:1px solid var(--silver);background:#000;color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:900px){.tgrid,.about .wrap,.cgrid{grid-template-columns:1fr}.jobs{grid-template-columns:repeat(2,minmax(0,1fr))}.wall{grid-template-columns:repeat(3,minmax(0,1fr))}.wall img:nth-child(n+4){display:none}}
+@media(max-width:600px){nav .links{width:100%;gap:0 16px}.row2{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tpics img{transition:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo bl metal" href="#top">McDonald Woodworks</a>
+    <div class="links">
+      <a href="#thrones">Phone Thrones</a>
+      <a href="#carvings">Carvings</a>
+      <a href="#custom">Custom Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <h1 class="bl metal">Tim McDonald</h1>
+  <div class="sub">Custom woodwork for your home &nbsp;·&nbsp; Hand-carved originals</div>
+  <p>Crown molding, ceilings, doors, vanities and built-ins done right, plus one-of-a-kind carvings you won't find anywhere else.</p>
+  <div class="ctas">
+    <a class="btn" href="#contact">Get a quote</a>
+    <a class="btn ghost" href="#thrones">See the Phone Thrones</a>
+  </div>
+  <div class="wall">
+    <img src="img/chip-mandala.jpg" alt="Chip-carved mandala panel in black and teal">
+    <img src="img/throne-skull.jpg" alt="Skull phone throne">
+    <img src="img/dome.jpg" alt="Custom wood domed ceiling in a round room" style="object-position:center 20%">
+    <img src="img/canes.jpg" alt="Five hand-carved walking canes">
+    <img src="img/chip-jewel.jpg" alt="Copper chip-carved panel set with glass jewels">
+  </div>
+</header>
+<div class="rule"></div>
+
+<section class="band thrones" id="thrones">
+  <video class="bgvid" id="bgvid" src="img/thrones-loop.mp4" poster="img/thrones-loop.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+  <div class="wrap tgrid">
+    <div class="tpics" id="tpics"></div>
+    <div>
+      <h2 class="bl metal">The Phone Throne</h2>
+      <p class="lede">A little lawn chair for your phone. Every Phone Throne is cut, carved and painted by hand, so no two are alike, and it holds your phone at the right angle for videos, recipes or a call.</p>
+      <ul class="points">
+        <li>Solid wood, carved and hand-painted</li>
+        <li>Fits most phones, with or without a case</li>
+        <li>One-of-a-kind designs, or ask for a custom one: your team, your initials, your idea</li>
+        <li>A great gift for the person who has everything</li>
+      </ul>
+      <a class="btn" href="#contact" data-ask="Custom Phone Throne">Order a Phone Throne</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="carvings">
+  <div class="wrap">
+    <h2 class="bl metal">Carvings</h2>
+    <p class="lede">Chip-carved panels, walking canes, sculptures, keepsake hearts and whatever else comes off the bench. Tap any piece for a closer look or to ask about it.</p>
+    <div class="filters" role="group" aria-label="Filter carvings" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band custom" id="custom">
+  <div class="wrap">
+    <h2 class="bl metal">Custom Home Work</h2>
+    <p class="lede">If it's made of wood and it goes in your house, Tim can build it. Trim and molding are second nature. The fun starts with the jobs other carpenters turn down.</p>
+    <div class="svc">
+      <div><b>Crown molding &amp; trim</b><p>Crown, baseboard, casing and wainscoting, cut tight and finished clean.</p></div>
+      <div><b>Ceilings</b><p>Coffered, beamed and wood-plank ceilings that make a room.</p></div>
+      <div><b>Doors &amp; built-ins</b><p>Barn doors, shelving, cabinets, mantels and window seats built to fit.</p></div>
+      <div><b>Custom furniture</b><p>Vanities, tables and one-off pieces designed around your space.</p></div>
+    </div>
+    <div class="jobs" id="jobs"></div>
+    <!-- EDIT: delete this line once crown molding photos are added -->
+    <p class="soon">Crown molding and trim photos coming soon.</p>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <img src="img/chip-teal.jpg" alt="Teal chip-carved panel on Tim's workbench" loading="lazy">
+    <div>
+      <h2 class="bl metal">Meet Tim</h2>
+      <p>Tim McDonald has spent years doing finish carpentry and custom woodwork in people's homes. If you can picture it in wood, he can design it and build it.</p>
+      <p>When he isn't on a job, he's in the shop carving: geometric chip-carved panels, walking canes, phone thrones, whatever idea won't leave him alone. Every piece is made by hand, start to finish.</p>
+      <p>And yes, the shop runs on silver and black.</p>
+      <a class="btn ghost" href="#contact">Talk to Tim</a>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap cgrid">
+    <div class="info">
+      <h2 class="bl metal">Get in Touch</h2>
+      <p class="lede">Want a carving, a custom Phone Throne or a quote on work at your house? Send Tim the details and he'll get back to you.</p>
+      <!-- ============ TIM'S CONTACT DETAILS ============
+           To change a phone number or email, change it in BOTH places on its line
+           (inside href="..." and the text shown). The form's "Open in email" button
+           uses whatever email is shown here. -->
+      <p><b>Phone / text:</b> <a id="phone" href="tel:+12547187487">(254) 718-7487</a></p>
+      <p><b>Email:</b> <a id="email" href="mailto:allthingswood82@gmail.com">allthingswood82@gmail.com</a></p>
+      <p><b>Follow the work:</b> <a href="https://www.tiktok.com/@allthingsraiderman" target="_blank" rel="noopener">TikTok @allthingsraiderman</a></p>
+      <!-- ============ END OF CONTACT DETAILS ============ -->
+    </div>
+    <div>
+      <form id="form" novalidate>
+        <div class="row2">
+          <label>Name<input id="f-name" required autocomplete="name"></label>
+          <label>Phone or email<input id="f-contact" required autocomplete="email"></label>
+        </div>
+        <label>What are you interested in?
+          <select id="f-type">
+            <option>Phone Throne</option>
+            <option>A carving</option>
+            <option>Custom home work (molding, ceilings, doors…)</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Tell Tim about it<textarea id="f-msg" placeholder="Which piece caught your eye, or what you'd like built, and where you're located."></textarea></label>
+        <button class="btn" type="submit">Prepare my message</button>
+      </form>
+      <div class="out" id="out" aria-live="polite">
+        <pre id="out-text"></pre>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn" type="button" id="copy">Copy message</button>
+          <a class="btn ghost" id="mail" href="#">Open in email</a>
+        </div>
+        <p class="note" id="copied"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="bl metal">McDonald Woodworks</span>
+  Handmade by Tim McDonald &nbsp;·&nbsp; &copy; <span id="yr">2026</span>
+</footer>
+
+<dialog id="lb" aria-label="Photo viewer">
+  <button class="close" id="lb-close" aria-label="Close">×</button>
+  <img id="lb-img" alt="">
+  <div class="cap"><span id="lb-cap"></span><a class="btn" href="#contact" id="lb-ask">Ask about this piece</a></div>
+</dialog>
+
+<script>
+{
+const thrones=[
+  ["throne-vine","Green Vine Phone Throne"],["throne-bolt","Lightning Bolt Phone Throne"],
+  ["throne-skull","Skull Phone Throne"],["throne-tower","Castle Tower Phone Throne"],["throne-squid","Green Squid Phone Throne"]];
+const carvings=[
+  ["chip-mandala","Starburst mandala","Chip carving"],["chip-jewel","Copper jewel panel","Chip carving"],
+  ["chip-teal","Teal diamond board","Chip carving"],["chip-oval","Black-cherry oval","Chip carving"],
+  ["chip-swirl","Spiral shield","Chip carving"],["chip-ray","Manta ray","Chip carving"],
+  ["chip-red","Red diamond shield","Chip carving"],["chip-tray-green","Green sunburst tray","Chip carving"],
+  ["chip-panel","Midnight panel","Chip carving"],["chip-blue","Blue shell panel","Chip carving"],
+  ["canes","Carved walking canes","Canes"],["twist","Twisted handle","Canes"],
+  ["hearts","Keepsake hearts","Keepsakes"],["star-top","Star mosaic","Keepsakes"],
+  ["sun-face","Sun face","Sculpture"],["wizard","Wizard totem","Sculpture"],["club","Spiked root club","Sculpture"]];
+const jobs=[
+  ["dome","Domed ceiling","Round room with a custom wood dome and pine walls","center 20%"],
+  ["dome-build","Dome, mid-build","Every rib cut and fit by hand","center 30%"],
+  ["patio","Cedar patio cover","Timber posts and rafters over a stone patio","center"],
+  ["cellar","Hillside cellar","Built into the slope with a metal roof","center"],
+  ["crutch-gate","Crutch gate","A garden gate built from old wooden crutches","center"],
+  ["barn-door","Rustic barn door","Custom door and frame","center"],
+  ["vanity","Live-edge vanity","Floating vanity with vessel sink","center"],
+  ["star-table","Star mosaic table","Hand-cut parquet tabletop","center"],
+  ["cabin","Elevated cabin","Wood siding and deck work","center"],
+  ["bug-chair","VW Bug chair","Old Beetle front end turned into a lounge chair with a built-in cooler. Sold for $1,000","center"]];
+const $=s=>document.querySelector(s);
+$("#yr").textContent=new Date().getFullYear();
+const bv=$("#bgvid");
+if(bv&&window.matchMedia("(prefers-reduced-motion: reduce)").matches){bv.removeAttribute("autoplay");bv.pause()}
+const lb=$("#lb"),lbImg=$("#lb-img"),lbCap=$("#lb-cap"),lbAsk=$("#lb-ask");
+function openLB(src,cap){lbImg.src="img/"+src+".jpg";lbImg.alt=cap;lbCap.textContent=cap;lbAsk.dataset.ask=cap;
+  if(lb.showModal)lb.showModal();else lb.setAttribute("open","")}
+function closeLB(){if(lb.close)lb.close();else lb.removeAttribute("open")}
+$("#lb-close").addEventListener("click",closeLB);
+lb.addEventListener("click",e=>{if(e.target===lb)closeLB()});
+lbAsk.addEventListener("click",closeLB);
+
+$("#tpics").innerHTML=thrones.map(([f,t])=>`<button type="button" data-src="${f}" data-cap="${t}"><img src="img/${f}.jpg" alt="${t}" loading="lazy"></button>`).join("");
+$("#jobs").innerHTML=jobs.map(([f,t,d,pos])=>`<figure><img src="img/${f}.jpg" alt="${t}" loading="lazy" style="object-position:${pos}" data-src="${f}" data-cap="${t}"><figcaption><b>${t}</b>${d}</figcaption></figure>`).join("");
+
+const cats=["All",...new Set(carvings.map(c=>c[2]))];
+let cur="All";
+function renderGrid(){
+  $("#grid").innerHTML=carvings.filter(c=>cur==="All"||c[2]===cur).map(([f,t])=>`<button type="button" class="item" data-src="${f}" data-cap="${t}"><img src="img/${f}.jpg" alt="${t}" loading="lazy"><span>${t}</span></button>`).join("");
+  $("#filters").innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cur}" data-cat="${c}">${c}</button>`).join("");
+}
+renderGrid();
+$("#filters").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cur=b.dataset.cat;renderGrid()}});
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-src]");
+  if(t&&!t.closest("dialog")){openLB(t.dataset.src,t.dataset.cap);return}
+  const a=e.target.closest("[data-ask]");
+  if(a){const n=a.dataset.ask;$("#f-type").value=/Throne/.test(n)?"Phone Throne":"A carving";
+    const m=$("#f-msg");if(!m.value)m.value="I'm interested in: "+n+". ";}
+});
+
+const form=$("#form");
+form.addEventListener("submit",e=>{
+  e.preventDefault();
+  const name=$("#f-name").value.trim(),contact=$("#f-contact").value.trim();
+  if(!name||!contact){(name?$("#f-contact"):$("#f-name")).focus();$("#copied").textContent="";return}
+  const text=`Hi Tim,\n\n${$("#f-msg").value.trim()||"I'd like to talk about a project."}\n\nInterested in: ${$("#f-type").value}\nName: ${name}\nReach me at: ${contact}`;
+  $("#out-text").textContent=text;
+  $("#mail").href="mailto:"+$("#email").textContent.trim()+"?subject="+encodeURIComponent("Woodwork inquiry from "+name)+"&body="+encodeURIComponent(text);
+  $("#out").classList.add("show");
+  $("#copied").textContent="Copy this and text it to "+$("#phone").textContent+", or open it in your email app.";
+});
+$("#copy").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText($("#out-text").textContent);$("#copied").textContent="Copied. Paste it into a text or email to Tim."}
+  catch(err){$("#copied").textContent="Couldn't copy automatically. Select the message above and copy it."}
+});
+}
+</script>
+</body>
+</html>
